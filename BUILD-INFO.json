@@ -1,0 +1,29 @@
+{
+  "tag": "v1.0.0-rc3",
+  "embedded_version": "1.0.0",
+  "platform": "macOS",
+  "distribution": "binary-only prerelease",
+  "build_source_snapshot_sha256": "ecb9cee00bd3b536275fd3ab05bebc32d009f8e6784deb98e78254eaecf93ee9",
+  "assets": [
+    {
+      "name": "BenagenDownloader-1.0.0-AppleSilicon.dmg",
+      "bytes": 6750401,
+      "sha256": "8ec4e3dba8bd4e6a473414cf02b34c2d164344afd6cf004cf14237ef4ba7d65d"
+    },
+    {
+      "name": "BenagenDownloader-1.0.0-Intel.dmg",
+      "bytes": 7960579,
+      "sha256": "1070acdd3d62e83deecb31f7ef29c8988fb6f4511eb5a3a5ce6c65e950ff8833"
+    },
+    {
+      "name": "benagen-dl-1.0.0-macos-arm64",
+      "bytes": 8543376,
+      "sha256": "7d93c609e2dac097f46be31e07d23de4ac0ecb2e94f72f7fe1794687898d1669"
+    },
+    {
+      "name": "benagen-dl-1.0.0-macos-x86_64",
+      "bytes": 11113648,
+      "sha256": "957ea7b75260702333bace50fa4814bb4991b65f0bac10693f41ab69fb258935"
+    }
+  ]
+}
