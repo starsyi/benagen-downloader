@@ -1,0 +1,6 @@
+8ec4e3dba8bd4e6a473414cf02b34c2d164344afd6cf004cf14237ef4ba7d65d  BenagenDownloader-1.0.0-AppleSilicon.dmg
+1070acdd3d62e83deecb31f7ef29c8988fb6f4511eb5a3a5ce6c65e950ff8833  BenagenDownloader-1.0.0-Intel.dmg
+d91632269c4d7916b16db2bdf8c47d88e7b2d4b66f781e79c10df574ba2f71ce  BenagenDownloader-1.0.0-Windows-x86_64.exe
+7d93c609e2dac097f46be31e07d23de4ac0ecb2e94f72f7fe1794687898d1669  benagen-dl-1.0.0-macos-arm64
+957ea7b75260702333bace50fa4814bb4991b65f0bac10693f41ab69fb258935  benagen-dl-1.0.0-macos-x86_64
+2cd4b4cf9f644474b0d52be017001ed4dd76930378730a6000dc4d10d84e561d  benagen-dl-1.0.0-linux-x86_64
