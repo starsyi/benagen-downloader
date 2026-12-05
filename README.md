@@ -1,3 +1,3 @@
-# Benagen Downloader 1.0.0
+# Benagen Downloader 1.0.1
 
-本标签归档包含正式版发布记录、更新说明和校验清单。Windows、macOS 与 Linux 可执行文件位于两站 v1.0.0 Release 的下载附件。
+此标签包含 1.0.1 的构建记录、更新说明和 SHA256 校验清单。六个程序从 GitHub 或 Gitee 的 v1.0.1 发布页下载。
